@@ -15,7 +15,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://storage.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 <style>
 :root{
   --bg:#F7F5F0;
@@ -612,9 +611,7 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
     <a class="brand" href="#top">Adithya × Carbon Trail</a>
     <nav aria-label="On this page">
       <a href="#why">Why Carbon Trail</a>
-      <a href="#idea">The idea</a>
       <a href="#case">Why this</a>
-      <a href="#gap">The gap</a>
       <a href="#journey">Journey</a>
       <a href="#seat">The seat</a>
       <a class="cta" href="#talk">Schedule</a>
@@ -632,7 +629,6 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
         <a class="btn" href="#why">Why Carbon Trail</a>
         <a class="btn ghost" href="mailto:nairadithya02@gmail.com?subject=Carbon%20Trail%20%E2%80%94%20a%20conversation%20with%20Adithya">Schedule a conversation</a>
       </div>
-      <a class="idea-flag" href="#idea"><b>My idea</b><span>The filing workflow I already run can pre-fill a listed supplier’s form. I came up with it. The steps are just below.</span></a>
       <div class="stats" aria-label="Proof points">
         <div class="stat"><b>$35k</b><span>International market bootstrapped at 18. One week of it was an $8,000 deal.</span></div>
         <div class="stat"><b>75% → 98%</b><span>Fill rate across 24 distributors. Purchase orders in, supply actually out.</span></div>
@@ -674,7 +670,7 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
 
       <div class="lane">
         <p class="lane-k">Where my experience sits</p>
-        <h3 class="lane-title">Carbon Trail sits between the two: supplier data in, footprints companies can report out.</h3>
+        <h3 class="lane-title">Carbon Trail sits between the two: it turns product and supplier data into footprints companies can report.</h3>
         <div class="shift">
           <div class="now">
             <b>Mysore Sandal · The supply side</b>
@@ -717,175 +713,10 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
     </div>
   </section>
 
-  <section class="idea-stage" id="idea" aria-labelledby="ideah">
-    <div class="wrap">
-      <div class="idea-head">
-        <p class="kicker">My idea</p>
-        <h2 id="ideah">Same engine. Pointed at the supplier file.</h2>
-        <p class="lede">I already run a four-step workflow on public filings. It finds a buyer and drafts an email I review before it sends. I came up with the next use myself. Run those same four steps on a listed supplier, and most of the form a brand is about to send is already written.</p>
-      </div>
-      <div class="lane">
-        <p class="lane-k">The workflow I run today</p>
-        <h3 class="lane-title">Public filing in. A reviewed email out.</h3>
-        <ol class="flow">
-          <li>
-            <span class="n">Step 1</span>
-            <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M8 13h8M8 17h5"/></svg>Read the filing</h3>
-            <p>Public sources only. The workflow starts from documents the company has already published.</p>
-            <ul class="chips"><li>Annual reports</li><li>SEC filings</li><li>Call transcripts</li><li>ESG disclosures</li></ul>
-          </li>
-          <li>
-            <span class="n">Step 2</span>
-            <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="19" cy="7" r="2"/><circle cx="19" cy="17" r="2"/><path d="M7 12h6M13 11.2 17.2 8.2M13 12.8l4.2 3.2"/></svg>Pull the signal</h3>
-            <p>It finds the moment worth acting on, inside a document a person would otherwise skim.</p>
-          </li>
-          <li>
-            <span class="n">Step 3</span>
-            <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M5 19c1.6-3 4-4.5 7-4.5s5.4 1.5 7 4.5"/></svg>Name the person</h3>
-            <p>Who owns that problem, and what they have already said on the record.</p>
-          </li>
-          <li>
-            <span class="n">Step 4</span>
-            <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 16-7-6 16-2.2-6.2z"/><path d="m11.8 14.8 8.2-9.8"/></svg>Draft, then I send</h3>
-            <p>A first email tied to the filing. I review every draft. Nothing goes out on its own. Reply rates tripled.</p>
-          </li>
-        </ol>
-      </div>
-
-      <p class="bridge">Same pages. Same read. I came up with a different handoff: a supplier form, instead of an email.</p>
-
-      <div class="lane">
-        <p class="lane-k">How I would build it for supplier data</p>
-        <h3 class="lane-title">Listed supplier in. A mostly written form out.</h3>
-        <ol class="flow build">
-          <li>
-            <span class="n">Step 1</span>
-            <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-3.5-3.5"/></svg>Match the supplier</h3>
-            <p>The brand names the supplier. If that company is listed, or sits under a listed parent, a filing with their name on it already exists.</p>
-          </li>
-          <li>
-            <span class="n">Step 2</span>
-            <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M8 13h8M8 17h5"/></svg>Read those same pages</h3>
-            <p>The same pass over the annual report, the SEC filing, and the ESG disclosure. This is the public company. It is a reading of what they already published.</p>
-          </li>
-          <li>
-            <span class="n">Step 3</span>
-            <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M4 9h16M9 9v10"/></svg>Pre-fill what is public</h3>
-            <p>Company-level lines land on the brand’s questions, each one tagged with its source. Site meters and SKU-level detail stay blank. A filing does not carry them.</p>
-          </li>
-          <li>
-            <span class="n">Step 4</span>
-            <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>They confirm the rest</h3>
-            <p>The supplier corrects the public lines and types only the gaps. A person checks the source before it counts. What they have to give the brand drops by a lot.</p>
-          </li>
-        </ol>
-        <figure class="pass">
-          <figcaption>
-            <p class="lane-k">An example of the pass</p>
-            <p>This is an example of the pass, not a result from a live account. The counts are here so you can see the shape. I have not measured them, and the form does not send itself.</p>
-          </figcaption>
-          <div class="pass-board" data-pass="0">
-            <div class="pass-frame">
-              <div class="pass-pane pane-0">
-                <p class="stage-k">1 of 5 · Extract</p>
-                <h3>Extract public filings</h3>
-                <p class="say">A listed supplier, or its listed parent, already published these pages. The pass starts there.</p>
-                <div class="src-row">
-                  <div class="src-card">
-                    <span>Public source</span>
-                    <b>EDGAR / SEC</b>
-                    <em>Form 10-K, footnotes, and tables</em>
-                    <div class="scan" aria-hidden="true"><i></i></div>
-                  </div>
-                  <div class="src-card">
-                    <span>ESG disclosures</span>
-                    <b>Sustainability PDFs</b>
-                    <em>CDP, CSRD, and the report they filed</em>
-                    <div class="scan" aria-hidden="true"><i></i></div>
-                  </div>
-                </div>
-              </div>
-              <div class="pass-pane pane-1">
-                <p class="stage-k">2 of 5 · Ingest</p>
-                <h3>Ingest the unstructured pages</h3>
-                <p class="say">PDFs, footnotes, and tables go into the same read I already run on a filing.</p>
-                <div class="ingest">
-                  <ul class="chips">
-                    <li>10-K</li><li>Footnotes</li><li>Tables</li>
-                  </ul>
-                  <div class="hub">One read</div>
-                  <ul class="chips">
-                    <li>ESG PDF</li><li>CDP</li><li>CSRD</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="pass-pane pane-2">
-                <p class="stage-k">3 of 5 · Parse</p>
-                <h3>Parse, match, and cite</h3>
-                <p class="say">A company-level line can be proposed only when the page names that supplier, or the listed parent, and the line can point back to the page.</p>
-                <div class="parse-row">
-                  <div class="parse-card"><span>Read</span><b>SEC tables</b><em>Pull the company total out of the 10-K</em></div>
-                  <div class="parse-card"><span>Read</span><b>ESG pages</b><em>Same pass over the disclosure</em></div>
-                  <div class="parse-card"><span>Match</span><b>The listed name</b><em>Supplier, or the parent that files</em></div>
-                  <div class="parse-card"><span>Cite</span><b>Page and line</b><em>Every proposed line names its source</em></div>
-                </div>
-              </div>
-              <div class="pass-pane pane-3">
-                <p class="stage-k">4 of 5 · Filter · example</p>
-                <h3>Five hundred points, as an example</h3>
-                <p class="say">Three hundred can be proposed from the filing. Two hundred stay open. Site meters and SKU-level detail stay in the open set, because a filing does not carry them.</p>
-                <div class="filter-top">
-                  <div><b>300</b><span>example · proposed from the filing</span></div>
-                  <div><b>200</b><span>example · still blank</span></div>
-                </div>
-                <canvas id="passDots" width="500" height="148" aria-hidden="true"></canvas>
-              </div>
-              <div class="pass-pane pane-4">
-                <p class="stage-k">5 of 5 · Hand-off · example</p>
-                <h3>A form that is mostly written</h3>
-                <p class="say">The supplier confirms the gaps. A person checks the source before any line counts.</p>
-                <div class="form-card">
-                  <div class="form-head">
-                    <b>Supplier form</b>
-                    <span class="ex-pill">60% written, as an example</span>
-                  </div>
-                  <ul class="form-lines">
-                    <li class="filled"><span>Scope 1 and 2, company total</span><em>Proposed · SEC 10-K</em></li>
-                    <li><span>Facility electricity mix</span><em>Blank · site meter</em></li>
-                    <li><span>Purchased goods, SKU level</span><em>Blank · not in a filing</em></li>
-                  </ul>
-                  <p class="form-foot">The open lines are what the supplier still has to give. Nothing here goes out on its own.</p>
-                </div>
-              </div>
-            </div>
-            <ol class="pass-rail">
-              <li><button type="button" data-pass-go="0">1. Extract public filings</button></li>
-              <li><button type="button" data-pass-go="1">2. Ingest unstructured pages</button></li>
-              <li><button type="button" data-pass-go="2">3. Parse, match, and cite</button></li>
-              <li><button type="button" data-pass-go="3">4. 500-point filter, as an example</button></li>
-              <li><button type="button" data-pass-go="4">5. Mostly written form</button></li>
-            </ol>
-          </div>
-        </figure>
-      </div>
-
-      <div class="shift">
-        <div class="now">
-          <b>Today</b>
-          <p>The form arrives empty. The supplier stalls, estimates, or sends nothing. Scope 3 inherits the guess.</p>
-        </div>
-        <div class="next">
-          <b>With this idea</b>
-          <p>The form arrives mostly written, and every proposed line names the filing it came from. The supplier finishes what was never public.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <section class="section wrap" id="case" aria-labelledby="caseh">
     <p class="kicker">Why I want this</p>
     <h2 id="caseh">This is the work I want to spend myself on.</h2>
-    <p class="intro">I can watch the same ground from 2002 to 2022. Cotton took the Aral Sea. A road took the forest in Pará. The Columbia Glacier became open water. Carbon Trail is the company that treats that as a measurement problem: go to the supplier, where the emissions actually sit, and come back with a number a brand can stand behind. That is why I am here.</p>
+    <p class="intro">I can watch the same ground from 2002 to 2022. Cotton took the Aral Sea. A road took the forest in Pará. The Columbia Glacier became open water. Carbon Trail is the company that treats that as a measurement problem: it helps brands build their footprint on real product and supplier data, so the number is one they can stand behind. That is why I am here.</p>
     <div class="case-picks" role="tablist" aria-label="Places">
       <button type="button" role="tab" data-place="aral" aria-selected="true">Aral Sea</button>
       <button type="button" role="tab" data-place="para" aria-selected="false">Pará</button>
@@ -907,26 +738,6 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
       <p id="caseText"></p>
     </div>
     <p class="credit">Imagery: Google Earth Timelapse (Google, Landsat, Copernicus), CC BY 4.0. Contains modified Copernicus Sentinel data (2015–2022). The published annual mosaic ends in 2022.</p>
-  </section>
-
-  <section class="band" id="gap" aria-labelledby="gaph">
-    <div class="section wrap">
-      <p class="kicker">Why this mission</p>
-      <h2 id="gaph">The report is the easy part. The supplier file is the job.</h2>
-      <p class="quote">If the data is an approximation, the decarbonization mission fails with it.</p>
-      <div class="facts">
-        <article class="fact"><b>The call I am already on</b><p>Founding SDR, US market, at IRIS. ESG disclosure is one of the products. Sustainability leaders can produce the report. They cannot get a supplier file they trust.</p></article>
-        <article class="fact"><b>Estée Lauder, same sentence</b><p>Reporting was not the struggle. Collection was. Scope 3 is where an estimate becomes the whole footprint.</p></article>
-        <article class="fact"><b>Why fashion</b><p>About 10% of global emissions. More than 90% of those sit in the supply chain, with mills and factories a brand does not control.</p></article>
-      </div>
-      <div class="chain">
-        <p class="kicker">Illustration</p>
-        <h3>A chain a brand already half-knows</h3>
-        <p class="hub-note">Cotton farm in Gujarat, spinning mill in Coimbatore, garment factory in Bangladesh, retail in Europe. An illustration, not an account I ran. The open rings are the lower tiers, where the file usually goes blank. The filled rings are the part a brand already knows.</p>
-        <div id="chainMap" role="img" aria-label="Illustration of a cotton-to-retail route. Not a client account."></div>
-        <p class="chain-note">Approximate places only. Gujarat, Coimbatore, Dhaka, Amsterdam. Map tiles © OpenStreetMap.</p>
-      </div>
-    </div>
   </section>
 
   <section class="section wrap" id="journey" aria-labelledby="journeyh">
@@ -965,8 +776,6 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
           <li><b>First SDR</b><span>Hired for the US market at IRIS. I wrote the GTM and run it in HubSpot.</span></li>
           <li><b>3× replies</b><span>Claude and Hugging Face workflow on public filings. Now a pilot dashboard with management.</span></li>
           <li><b>Public only</b><span>Annual reports, SEC filings, call transcripts, news, ESG disclosures. I review every draft before it sends.</span></li>
-          <li><b>The gap</b><span>Same line from sustainability leaders, including at Estée Lauder: the report is fine. The supplier file is not.</span></li>
-          <li><b><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg> Next</b><span>Point that habit at supplier data, inside Carbon Trail’s product, with the team that owns ingestion.</span></li>
         </ul>
       </article>
     </div>
@@ -1020,7 +829,7 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
       </div>
       <div class="result">
         <strong>3× replies</strong>
-        <p>The engine tripled reply rates. It is now a pilot, and I am developing the dashboard with management so the wider team can use it. Same habit I would bring to supplier files: unstructured input, a structured decision, a person accountable for what gets sent or ingested.</p>
+        <p>The engine tripled reply rates. It is now a pilot, and I am developing the dashboard with management so the wider team can use it. Same habit I would bring to client data: messy input, a structured decision, and a person accountable for what goes out.</p>
       </div>
       <p class="fine">The workflow reads public documents. It does not invent client data, and the emails stay in review before they are sent from HubSpot.</p>
 
@@ -1057,7 +866,6 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
     <span>Adithya Nair · Prepared for Carbon Trail · Updated December 2026</span>
   </div>
 </footer>
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
 <script>
 (function(){
