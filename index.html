@@ -14,7 +14,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://storage.googleapis.com">
-<link rel="preload" as="image" href="poster.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 <style>
@@ -126,6 +125,13 @@ h1 .for{color:var(--green)}
 }
 .stat span{color:var(--muted); font-size:.86rem; line-height:1.35}
 
+.why{padding:40px 0 64px}
+.why h2{font-size:clamp(2.2rem, 4.8vw, 3.5rem); max-width:18ch; letter-spacing:-.035em; margin-top:6px}
+.why .lane:first-of-type{margin-top:22px}
+.hero .stats{margin-top:4px}
+.more{font-weight:600; color:var(--green); text-decoration:none}
+.more:hover{text-decoration:underline}
+@media (min-width:901px){.flow.three{grid-template-columns:repeat(3, minmax(0,1fr))}}
 .film{padding:12px 0 64px}
 .film .stats{margin-top:22px}
 .film-head{display:grid; gap:8px; margin-bottom:18px; max-width:70ch}
@@ -229,7 +235,7 @@ h1 .for{color:var(--green)}
 
 .band{background:linear-gradient(180deg, rgba(229,239,232,.65), rgba(244,241,234,0)); border-block:1px solid rgba(30,86,49,.08)}
 .section{padding:72px 0}
-#journey,#video,#gap,#seat,#talk,#idea,#case{scroll-margin-top:84px}
+#journey,#why,#gap,#seat,#talk,#idea,#case{scroll-margin-top:84px}
 .case-picks{display:flex; flex-wrap:wrap; gap:8px; margin-top:22px}
 .case-picks button{
   font:inherit; cursor:pointer; border-radius:999px; padding:8px 14px;
@@ -563,7 +569,7 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
 
 @media (max-width:900px){
   html{scroll-padding-top:132px}
-  #journey,#video,#gap,#seat,#talk,#idea,#case{scroll-margin-top:132px}
+  #journey,#why,#gap,#seat,#talk,#idea,#case{scroll-margin-top:132px}
   .stats,.pipe,.metrics{grid-template-columns:1fr 1fr}
   .stat:nth-child(3),.stat:nth-child(4){border-top:1px solid var(--line)}
   .stat:nth-child(odd){border-left:0}
@@ -605,7 +611,7 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
   <div class="wrap">
     <a class="brand" href="#top">Adithya × Carbon Trail</a>
     <nav aria-label="On this page">
-      <a href="#video">Video</a>
+      <a href="#why">Why Carbon Trail</a>
       <a href="#idea">The idea</a>
       <a href="#case">Why this</a>
       <a href="#gap">The gap</a>
@@ -623,41 +629,90 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
       <h1>Adithya Nair <span class="x">×</span> <span class="for">Carbon Trail</span></h1>
       <p class="sub">Bridging technical data operations and strategic customer success.</p>
       <div class="hero-actions">
-        <a class="btn" href="#video">Watch the video</a>
+        <a class="btn" href="#why">Why Carbon Trail</a>
         <a class="btn ghost" href="mailto:nairadithya02@gmail.com?subject=Carbon%20Trail%20%E2%80%94%20a%20conversation%20with%20Adithya">Schedule a conversation</a>
       </div>
       <a class="idea-flag" href="#idea"><b>My idea</b><span>The filing workflow I already run can pre-fill a listed supplier’s form. I came up with it. The steps are just below.</span></a>
-    </div>
-  </section>
-
-  <section class="film" id="video" aria-labelledby="filmh">
-    <div class="wrap">
-      <div class="film-head">
-        <p class="kicker">The pitch</p>
-        <h2 id="filmh">The Operational Journey: Bootstrapping, Scaling, and AI Execution</h2>
-      </div>
-      <div class="stage">
-        <figure class="player">
-          <button class="poster" id="play" type="button" aria-label="Play the video for Carbon Trail">
-            <img alt="" src="poster.jpg" width="1280" height="720" decoding="async" fetchpriority="high">
-            <span class="play"><b aria-hidden="true">▶</b><span>Play the video</span></span>
-          </button>
-        </figure>
-        <aside class="brief">
-          <h3>Jump the video</h3>
-          <p>Three phases. Pick one and the page goes to that chapter.</p>
-          <ul class="jump">
-            <li><button type="button" data-jump="base" aria-current="true"><strong>01 · Foundation</strong><span>$35k market at 18. Buyers came back after 3 years.</span></button></li>
-            <li><button type="button" data-jump="scale"><strong>02 · Scale</strong><span>75% → 98% fill rate. ₹60 Cr → ₹120+ Cr.</span></button></li>
-            <li><button type="button" data-jump="esg"><strong>03 · Tech &amp; ESG</strong><span>Intent engine on SEC and ESG filings. 3× replies.</span></button></li>
-          </ul>
-        </aside>
-      </div>
       <div class="stats" aria-label="Proof points">
         <div class="stat"><b>$35k</b><span>International market bootstrapped at 18. One week of it was an $8,000 deal.</span></div>
         <div class="stat"><b>75% → 98%</b><span>Fill rate across 24 distributors. Purchase orders in, supply actually out.</span></div>
         <div class="stat"><b>₹60→120+ Cr</b><span>Annual business at Mysore Sandal during my tenure.</span></div>
         <div class="stat"><b>3×</b><span>Reply rate from an intent engine I built on public SEC and ESG filings.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="why" id="why" aria-labelledby="whyh">
+    <div class="wrap">
+      <p class="kicker">Why Carbon Trail</p>
+      <h2 id="whyh">Why fashion, and why Carbon Trail.</h2>
+      <p class="intro">I want my work to make a difference, and fashion is an industry where I can make one. Most fashion brands face the same problem: their footprint depends on product and supplier data held by mills and factories they don't control.</p>
+
+      <div class="lane">
+        <p class="lane-k">How better data trickles down the chain</p>
+        <h3 class="lane-title">Fix it at the brand, and the whole chain gets better.</h3>
+        <ol class="flow three">
+          <li>
+            <span class="n">Brand or retailer</span>
+            <h3>Asks for better data</h3>
+            <p>The product and supplier data the footprint actually depends on.</p>
+          </li>
+          <li>
+            <span class="n">Garment factories</span>
+            <h3>Track it better</h3>
+            <p>Once a brand asks for it, its suppliers start tracking it properly.</p>
+          </li>
+          <li>
+            <span class="n">Mills and material suppliers</span>
+            <h3>Share real data</h3>
+            <p>Facility data from where the emissions actually sit.</p>
+          </li>
+        </ol>
+        <p class="bridge">The workflow improves across the entire chain. Carbon Trail works with brands and retailers, and with the manufacturers who supply them, so a footprint can be built on real product and supplier data instead of rough estimates.</p>
+        <p class="intro next">Carbon Trail is also a lean team. That gives me the chance to wear multiple hats and get things working.</p>
+      </div>
+
+      <div class="lane">
+        <p class="lane-k">Where my experience sits</p>
+        <h3 class="lane-title">Carbon Trail sits between the two: supplier data in, footprints companies can report out.</h3>
+        <div class="shift">
+          <div class="now">
+            <b>Mysore Sandal · The supply side</b>
+            <p>Supply chain, procurement, retailers and end customers across 9 channels. I set a standard for how data was collected at every level, so the numbers could be trusted.</p>
+          </div>
+          <div class="next">
+            <b>IRIS RegTech · The reporting side</b>
+            <p>IRIS is a B2B SaaS company, not an audit firm. Its platform, IRIS CARBON, helps companies produce financial and ESG reports, including reports under the EU's CSRD. I built our go-to-market for the US.</p>
+          </div>
+        </div>
+        <p class="intro next">As an SDR, my work ends once the meeting is booked. I want to own what happens after that. I have also been keeping track of ESG frameworks for a while, mainly the GHG Protocol and CSRD, which I see up close at IRIS. What keeps me interested is that these rules are slowly changing how companies run, not just how they report.</p>
+      </div>
+
+      <div class="lane">
+        <p class="lane-k">How I work</p>
+        <h3 class="lane-title">Find the gap in a process, and fix it so the workflow runs better.</h3>
+        <div class="overlap">
+          <article>
+            <h3>Improve processes with systems</h3>
+            <p>A project workspace for Carbon Trail that shows where each onboarding stands and what needs to happen next. I sent it with the M&amp;S onboarding plan.</p>
+            <a class="more" href="cs-workspace/">Open the workspace →</a>
+          </article>
+          <article>
+            <h3>Sort data with rules</h3>
+            <p>For the Moda Vanguard assignment, I sorted the ledger with rules first, so the outcome stays under control. Rows the rules can't place go to a person. Where the data couldn't be trusted, like a credit with no matching purchase, I held it for Finance to confirm instead of guessing.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="lane">
+        <p class="lane-k">The next five years</p>
+        <h3 class="lane-title">Grow with Carbon Trail, from running onboardings to leading Customer Success.</h3>
+        <div class="facts">
+          <article class="fact"><b>Year 1 · Learn and build</b><p>Learn Carbon Trail's methodology and LCA engine in depth. Run onboardings and proofs of concept end to end, turn what I learn into a playbook the team can reuse, and put systems in place that the team uses every day.</p></article>
+          <article class="fact"><b>Years 2–3 · Own and expand</b><p>Own a group of enterprise accounts through renewal and expansion, from carbon accounting to product footprints and Digital Product Passport readiness. Take problems that keep coming up with clients back to product, so they get fixed once.</p></article>
+          <article class="fact"><b>Years 4–5 · Lead the team</b><p>Lead Customer Success. Build and train the team, and judge it on how fast clients reach a result they can report, and how many stay and grow.</p></article>
+        </div>
+        <p class="bridge">This is not a stepping stone for me. I would like the chance to show you what I can do with your clients.</p>
       </div>
     </div>
   </section>
@@ -862,7 +917,7 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
       <div class="facts">
         <article class="fact"><b>The call I am already on</b><p>Founding SDR, US market, at IRIS. ESG disclosure is one of the products. Sustainability leaders can produce the report. They cannot get a supplier file they trust.</p></article>
         <article class="fact"><b>Estée Lauder, same sentence</b><p>Reporting was not the struggle. Collection was. Scope 3 is where an estimate becomes the whole footprint.</p></article>
-        <article class="fact"><b>Why fashion, and past it</b><p>About 10% of global emissions. More than 90% of those sit in the supply chain. The same supplier-file failure shows up beyond apparel.</p></article>
+        <article class="fact"><b>Why fashion</b><p>About 10% of global emissions. More than 90% of those sit in the supply chain, with mills and factories a brand does not control.</p></article>
       </div>
       <div class="chain">
         <p class="kicker">Illustration</p>
@@ -885,7 +940,7 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
           <li><b>$35k</b><span>International secondary market. No team. No playbook.</span></li>
           <li><b>6 countries</b><span>US, UK, Canada, Denmark, Australia, Singapore.</span></li>
           <li><b>3 years later</b><span>Buyers searched for me by name. They came back for trust and a process.</span></li>
-          <li><b>The seat</b><span>Customer success, GTM, a point of view on the product, and hiring. That is why this video exists.</span></li>
+          <li><b>The seat</b><span>Customer success, GTM, a point of view on the product, and hiring. That is the seat I am applying for.</span></li>
         </ul>
       </article>
       <article class="chapter" id="ch-scale">
@@ -999,31 +1054,13 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
 </main>
 <footer>
   <div class="wrap">
-    <span>Adithya Nair · Prepared for Carbon Trail · November 2026</span>
+    <span>Adithya Nair · Prepared for Carbon Trail · Updated December 2026</span>
   </div>
 </footer>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
 <script>
 (function(){
-  var play = document.getElementById("play");
-  play.addEventListener("click", function(){
-    if(play.classList.contains("playing")) return;
-    play.classList.add("playing");
-    play.setAttribute("aria-label", "Brief is playing");
-    play.innerHTML = '<iframe src="https://drive.google.com/file/d/1bXbXZBlFGFx8zlrkGau8x6FB7JvRLrIP/preview" title="Adithya Nair — video for Carbon Trail" allow="autoplay; fullscreen" allowfullscreen></iframe>';
-  });
-  document.querySelectorAll("[data-jump]").forEach(function(b){
-    b.addEventListener("click", function(){
-      var name = b.getAttribute("data-jump");
-      document.querySelectorAll("[data-jump]").forEach(function(x){
-        if(x.getAttribute("data-jump") === name) x.setAttribute("aria-current", "true");
-        else x.removeAttribute("aria-current");
-      });
-      var target = document.getElementById("ch-" + name);
-      if(target) target.scrollIntoView({behavior:"smooth", block:"start"});
-    });
-  });
   var links = Array.prototype.slice.call(document.querySelectorAll('.nav nav a'));
   var targets = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
   function onScroll(){
