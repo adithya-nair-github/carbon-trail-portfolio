@@ -129,6 +129,8 @@ h1 .for{color:var(--green)}
 .why .lane:first-of-type{margin-top:22px}
 .hero .stats{margin-top:4px}
 .more{font-weight:600; color:var(--green); text-decoration:none}
+.overlap .kicker{font-size:.72rem; color:var(--emerald)}
+.why .overlap h3{font-size:1.35rem}
 .more:hover{text-decoration:underline}
 @media (min-width:901px){.flow.three{grid-template-columns:repeat(3, minmax(0,1fr))}}
 .film{padding:12px 0 64px}
@@ -689,13 +691,16 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
         <h3 class="lane-title">Find the gap in a process, and fix it so the workflow runs better.</h3>
         <div class="overlap">
           <article>
-            <h3>Improve processes with systems</h3>
-            <p>A project workspace for Carbon Trail that shows where each onboarding stands and what needs to happen next. I sent it with the M&amp;S onboarding plan.</p>
+            <p class="kicker">Project management</p>
+            <h3>Onboarding workspace</h3>
+            <p>A project workspace that shows where each client onboarding stands, who owns the next step and what needs to happen before go-live. I built it alongside the M&amp;S onboarding plan: a one-month proof of concept and a three-to-four-month rollout.</p>
             <a class="more" href="cs-workspace/">Open the workspace →</a>
           </article>
           <article>
-            <h3>Sort data with rules</h3>
-            <p>For the Moda Vanguard assignment, I sorted the ledger with rules first, so the outcome stays under control. Rows the rules can't place go to a person. Where the data couldn't be trusted, like a credit with no matching purchase, I held it for Finance to confirm instead of guessing.</p>
+            <p class="kicker">Moda Vanguard · Scope 3</p>
+            <h3>General ledger classifier</h3>
+            <p>A tool that sorts every ledger row into GHG Protocol Scope 3 categories, gives a written reason for each decision and builds the Category 1 upload in Carbon Trail's template. Rules come first, so the outcome stays under control. Rows the rules can't place go to a person, and a credit with no matching purchase is held for Finance instead of guessed. On a second test ledger in a different format, it got 38 of 47 rows right first time.</p>
+            <a class="more" href="https://scope3-classifier.streamlit.app/" target="_blank" rel="noopener">Open the classifier →</a>
           </article>
         </div>
       </div>
